@@ -1,5 +1,5 @@
 {
-  "originHash" : "94e3f6567edd0328a5df37d94119da0f8e18f0bb6b16fb659b11b3a039b325db",
+  "originHash" : "fc17055dc0997549a9dc18cf1293747646b363f31d77044b5438453c49c35956",
   "pins" : [
     {
       "identity" : "abseil-cpp-binary",
@@ -60,8 +60,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/google/GoogleUtilities.git",
       "state" : {
-        "revision" : "cc31f5ed464b111f877ce8554cbef4455d410d91",
-        "version" : "8.1.4"
+        "revision" : "99383563de9881dab42b7e49b684f3a17eff7a8c",
+        "version" : "8.1.6"
       }
     },
     {
