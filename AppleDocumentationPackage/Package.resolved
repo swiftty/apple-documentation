@@ -177,8 +177,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/swiftty/XcodeGenBinary.git",
       "state" : {
-        "revision" : "af505ca37fe993ae36a2f10dc5efc2ba1ac5c9bb",
-        "version" : "2.49.0"
+        "revision" : "bf1ac3d6c95e9d8dace1d620bf88d88a5ef1e007",
+        "version" : "2.49.1"
       }
     }
   ],
