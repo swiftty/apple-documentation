@@ -20,7 +20,7 @@ runs:
       shell: bash
       run: |
         # renovate-xcodereleases: runs-on=xcode-27
-        sudo xcode-select --switch "/Applications/Xcode_27.2.app"
+        sudo xcode-select --switch "/Applications/Xcode_27.3.app"
     - name: Prepare project
       shell: bash
       run: |
